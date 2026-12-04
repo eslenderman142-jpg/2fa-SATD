@@ -1,0 +1,5 @@
+CREATE USER IF NOT EXISTS 'satd_app'@'localhost' IDENTIFIED BY 'SatdApp2026!';
+CREATE USER IF NOT EXISTS 'satd_app'@'%' IDENTIFIED BY 'SatdApp2026!';
+GRANT SELECT, INSERT, UPDATE, DELETE ON satd_db.* TO 'satd_app'@'localhost';
+GRANT SELECT, INSERT, UPDATE, DELETE ON satd_db.* TO 'satd_app'@'%';
+FLUSH PRIVILEGES;
